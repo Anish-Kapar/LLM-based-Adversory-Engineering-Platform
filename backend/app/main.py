@@ -3,7 +3,10 @@ from fastapi.middleware.cors import CORSMiddleware
 
 from app.config import settings
 from app.database import Base, engine
-from app.api.routes import rounds
+from app.logging_config import setup_logging
+from app.api.routes import rounds, llm
+
+setup_logging()
 
 
 def create_app() -> FastAPI:
@@ -32,6 +35,7 @@ def create_app() -> FastAPI:
     Base.metadata.create_all(bind=engine)
 
     app.include_router(rounds.router)
+    app.include_router(llm.router)
 
     @app.get("/health")
     def health_check():
