@@ -55,4 +55,4 @@ teammate reviews -> merge. `dev` merges into `main` only at week milestones.
 | Animesh Soni | [@AnimeshSoni777](https://github.com/AnimeshSoni777) |
 | Anish Kapar | [@Anish-Kapar](https://github.com/Anish-Kapar) |
 | Ajay Kumar | [@AJAY-KUMAR-0](https://github.com/AJAY-KUMAR-0) |
-| Aryan Lagwal | — |
+| Aryan Lagwal | [@aryanlagwal09](https://github.com/aryanlagwal09) |
