@@ -1,0 +1,23 @@
+version: "3.9"
+
+services:
+  dvwa:
+    image: vulnerables/web-dvwa
+    container_name: target_dvwa
+    ports:
+      - "127.0.0.1:8081:80"   # only reachable from our own machine
+    networks:
+      - target_net
+
+  juice-shop:
+    image: bkimminich/juice-shop
+    container_name: target_juiceshop
+    ports:
+      - "127.0.0.1:8082:3000"
+    networks:
+      - target_net
+
+networks:
+  target_net:
+    driver: bridge
+    internal: false   # keep false for now so agents on host can reach it; can be tightened later

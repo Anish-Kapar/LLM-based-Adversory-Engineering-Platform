@@ -1,0 +1,11 @@
+version: "3.9"
+
+# This root compose file will grow week by week:
+#   Week 1 (today)  -> just includes the isolated target apps
+#   Week 3          -> add the backend service here
+#   Week 4          -> add the frontend service here
+# Kept separate from target_env/docker-compose.yml so the vulnerable
+# apps can be started/stopped independently of our own code.
+
+include:
+  - target_env/docker-compose.yml
